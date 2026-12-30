@@ -1,0 +1,6 @@
+Roll No | Name          | Age | Department  | Email
+101     | Aditi Menon   | 19  | Commerce    | aditi@example.com
+102     | Farhan Ali    | 20  | Mechanical  | farhan@example.com
+103     | Joseph Mathew | 21  | Physics     | joseph@example.com
+104     | Lakshmi Iyer  | 18  | Mathematics | lakshmi@example.com
+105     | Naveen Babu   | 22  | Civil       | naveen@example.com
